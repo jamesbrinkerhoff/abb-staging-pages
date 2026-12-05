@@ -31,17 +31,30 @@
 # PP27 sales page on vip.soniagomez.net/workshop (James OK Oct 23 2026, 6:21 PM COT, "set up b").
 # Proxy (status 200) to the Cloudflare Worker abb-join-live. No DNS change. Checkout links stay on pay.authoritybrandbuilder.com.
 # The page's only other root-relative URLs are its /_a/ images. Its tracking relay posts to https://join.authoritybrandbuilder.com directly.
+# UNPUBLISHED 2026-12-05 (James: 1:15 PM COT card "unpublish the whole old $27 path"; 1:30 PM COT go on live changes).
+# The old $27 workshop sales page and its confirmation page now return the standard 404. The page itself is not deleted: it is still on
+# Cloudflare Worker abb-join-live. To restore, put back the commented status-200 proxy rules below.
 [[redirects]]
   from = "/workshop"
-  to = "https://join.authoritybrandbuilder.com/perfect-pitch-workshop"
-  status = 200
+  to = "/404.html"
+  status = 404
   force = true
+# (was) [[redirects]]
+# (was)   from = "/workshop"
+# (was)   to = "https://join.authoritybrandbuilder.com/perfect-pitch-workshop"
+# (was)   status = 200
+# (was)   force = true
 
 [[redirects]]
   from = "/workshop/"
-  to = "https://join.authoritybrandbuilder.com/perfect-pitch-workshop"
-  status = 200
+  to = "/404.html"
+  status = 404
   force = true
+# (was) [[redirects]]
+# (was)   from = "/workshop/"
+# (was)   to = "https://join.authoritybrandbuilder.com/perfect-pitch-workshop"
+# (was)   status = 200
+# (was)   force = true
 
 [[redirects]]
   from = "/_a/*"
@@ -67,17 +80,30 @@
 
 # PP27 "you're set" confirmation page for the GHL trigger links 'PP27 link OK' and 'PP27 I'm coming' (James go Oct 25 2026, 5:08 PM COT; vip host 5:11 PM COT).
 # Proxied (status 200) to Cloudflare Worker abb-join-live /pp27-youre-set. noindex, no nav, no pixel. The page has no root-relative URLs.
+# UNPUBLISHED 2026-12-05 (James: 1:15 PM COT card "unpublish the whole old $27 path"; 1:30 PM COT go on live changes).
+# The old $27 workshop sales page and its confirmation page now return the standard 404. The page itself is not deleted: it is still on
+# Cloudflare Worker abb-join-live. To restore, put back the commented status-200 proxy rules below.
 [[redirects]]
   from = "/youre-set"
-  to = "https://join.authoritybrandbuilder.com/pp27-youre-set"
-  status = 200
+  to = "/404.html"
+  status = 404
   force = true
+# (was) [[redirects]]
+# (was)   from = "/youre-set"
+# (was)   to = "https://join.authoritybrandbuilder.com/pp27-youre-set"
+# (was)   status = 200
+# (was)   force = true
 
 [[redirects]]
   from = "/youre-set/"
-  to = "https://join.authoritybrandbuilder.com/pp27-youre-set"
-  status = 200
+  to = "/404.html"
+  status = 404
   force = true
+# (was) [[redirects]]
+# (was)   from = "/youre-set/"
+# (was)   to = "https://join.authoritybrandbuilder.com/pp27-youre-set"
+# (was)   status = 200
+# (was)   force = true
 
 # Privacy Policy for You Prosper LLC / Authority Brand Builder (James OK Oct 25 2026, 6:36 PM COT, Marcus chat: "Can you guys create the privacy policy link? Host it wherever it needs to be hosted?").
 # Needed for the Meta app to go Live. Static page in this repo at pages/privacy/index.html. /privacy serves it (200), /privacy/ 301s to /privacy.
