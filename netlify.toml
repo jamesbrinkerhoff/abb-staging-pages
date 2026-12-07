@@ -28,6 +28,27 @@
   status = 404
   force = true
 
+# vip.soniagomez.net/prep/ (PP27 workshop buyer prep form, GHL form JEyUT8wB2w04WUS7fzeQ).
+# UNPUBLISHED 2026-12-07 (James 1:39 PM COT, Gene chat: "Take down anything that shows workshop for us. We don't have anything set in stone yet.").
+# Standard 404 like /workshop. The page is not deleted: prep/index.html is still in this repo. To restore, remove these three rules.
+[[redirects]]
+  from = "/prep"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/prep/"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/prep/index.html"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # PP27 sales page on vip.soniagomez.net/workshop (James OK Oct 23 2026, 6:21 PM COT, "set up b").
 # Proxy (status 200) to the Cloudflare Worker abb-join-live. No DNS change. Checkout links stay on pay.authoritybrandbuilder.com.
 # The page's only other root-relative URLs are its /_a/ images. Its tracking relay posts to https://join.authoritybrandbuilder.com directly.
