@@ -161,3 +161,10 @@
   to = "/terms"
   status = 301
   force = true
+
+# Dec 15 2026 (James 9:45 AM COT: "anything that has a 404 ... could all forward to the lost yes").
+# Catch-all LAST and NOT forced: it only fires when no file or earlier rule matches, so /privacy, /terms, /success-call/ and the deliberate 404 rules above are untouched.
+[[redirects]]
+  from = "/*"
+  to = "https://thelostyes.com/"
+  status = 301
